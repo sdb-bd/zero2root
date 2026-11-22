@@ -1,0 +1,46 @@
+# Environment configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.p7b
+*.p7c
+*.crt
+*.cer
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*.ovpn
+*.conf.secret
+*credentials*
+*credential*
+*secret*
+*token*
+
+# Python bytecode and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Temporary or potentially sensitive security-tool output
+*.pcap
+*.pcapng
+*.nmap
+*.gnmap
+*.xml
+scan-output/
+scan-results/
+reports/raw/
+
+# Editor and operating-system artifacts
+.DS_Store
+Thumbs.db
