@@ -36,6 +36,7 @@ The guides include commands and exercises for study. A command appearing in a gu
 ## Repository navigation
 
 - [Week 1 overview](week-01/README.md)
+- [Week 2 overview — Web Application Security](week-02/README.md)
 - Day guides:
   - [Day 1 — Linux fundamentals](week-01/day-01-linux-fundamentals/README.md)
   - [Day 2 — Networking fundamentals](week-01/day-02-networking-fundamentals/README.md)
@@ -56,6 +57,6 @@ The reported Day 7 findings include VirtualBox-related kernel messages and a DHC
 
 Only scan systems and networks that you own or are explicitly authorized to test. Obtain permission, define the scope, use conservative settings, and follow applicable laws and lab rules. Do not use the examples in this repository to probe public or third-party systems without authorization.
 
-## Upcoming learning
+## Web Application Security
 
-**Web Application Security** — HTTP fundamentals, browser/server interactions, common web vulnerabilities, and safe testing in intentionally vulnerable or otherwise authorized environments.
+Week 2 documents foundational study and controlled local exercises in HTTP, browser sessions, Burp Suite, SQL injection, XSS, access control, and authentication security. See the [Week 2 overview](week-02/README.md).
