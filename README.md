@@ -37,6 +37,7 @@ The guides include commands and exercises for study. A command appearing in a gu
 
 - [Week 1 overview](week-01/README.md)
 - [Week 2 overview — Web Application Security](week-02/README.md)
+- [Week 3 — SOC Operations & Security Monitoring](week-03-soc-operations/README.md)
 - Day guides:
   - [Day 1 — Linux fundamentals](week-01/day-01-linux-fundamentals/README.md)
   - [Day 2 — Networking fundamentals](week-01/day-02-networking-fundamentals/README.md)

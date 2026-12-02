@@ -1,0 +1,6 @@
+Dec  2 09:00:00 lab-host sshd[1001]: Failed password for analyst from 192.168.1.50 port 40001 ssh2
+Dec  2 09:00:05 lab-host sshd[1002]: Failed password for analyst from 192.168.1.50 port 40002 ssh2
+Dec  2 09:00:10 lab-host sshd[1003]: Failed password for analyst from 192.168.1.50 port 40003 ssh2
+Dec  2 09:00:15 lab-host sshd[1004]: Failed password for analyst from 192.168.1.50 port 40004 ssh2
+Dec  2 09:00:20 lab-host sshd[1005]: Failed password for analyst from 192.168.1.50 port 40005 ssh2
+Dec  2 09:01:05 lab-host sshd[1006]: Accepted password for analyst from 192.168.1.25 port 41000 ssh2

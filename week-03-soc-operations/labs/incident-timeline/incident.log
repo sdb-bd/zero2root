@@ -1,0 +1,9 @@
+2026-12-02 09:00:10 SSH Failed login user=analyst src=185.220.101.5
+2026-12-02 09:00:15 SSH Failed login user=analyst src=185.220.101.5
+2026-12-02 09:00:20 SSH Failed login user=analyst src=185.220.101.5
+2026-12-02 09:01:05 SSH Successful login user=analyst src=185.220.101.5
+2026-12-02 09:02:10 PROCESS executed user=analyst command=whoami
+2026-12-02 09:03:15 PROCESS executed user=analyst command=id
+2026-12-02 09:04:20 FILE accessed user=analyst file=/etc/passwd
+2026-12-02 09:05:30 NETWORK connection user=analyst dst=192.168.1.100
+2026-12-02 09:10:00 SOC alert generated type=Suspicious SSH Login
